@@ -67,7 +67,7 @@ pip install -r requirements.txt
 3. Start the app: `streamlit run app.py`
 
 ## Data
-Two public Kaggle datasets: `train.csv` (autism screening, adults) and `Autism-Child-Data.csv` (autism screening, children). Add the links and licences here. Do not upload the raw files if the licence does not allow it.
+Two public Kaggle datasets: `train.csv` (autism screening, adults) and `Autism-Child-Data.csv` (autism screening, children). https://www.kaggle.com/datasets/umeradnaan/autism-screening, https://www.kaggle.com/datasets/uppulurimadhuri/dataset.
 
 ## Screenshot
 ![BrightMind Streamlit app](images/app-screenshot.png)
